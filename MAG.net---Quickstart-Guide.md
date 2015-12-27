@@ -1,4 +1,4 @@
 ## (1) Mobile Data Acquisition
 
 
-## (2) Central Private Storage
+## (2) Private Storage for Linked Facts
