@@ -1,7 +1,3 @@
-Welcome to the **MAG.net** wiki!
-
-# Quickstart Guide
-
 ## (1) Mobile Data Acquisition
 
 
