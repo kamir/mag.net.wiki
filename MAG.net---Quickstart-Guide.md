@@ -1,9 +1,11 @@
 ## (1) Mobile Data Acquisition
 
-Currently, there is the mobile application for Android (version 4.4 and higher) and the web based of the 
-Media Wiki software.
+Currently, there is just one mobile app for Android (version 4.4 and higher). The web based user interface is as simple as the Media Wiki software - since a Media-Wiki is the backend of the MAG.net toolbox.
 
+After loading the app, it is ready to take notes, if the green bar is visible in the bottom. If the server is not
+available this bar is red and the app can not be used. Make sure, that your device is connected to the network.
 ![screen1](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1.png)
+
 
 ![screen1-1](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1-1.png)
 
