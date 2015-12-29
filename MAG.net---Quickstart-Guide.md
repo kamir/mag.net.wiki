@@ -19,12 +19,12 @@ checkbox is checked your note has also a geo-context, beside the project, user a
 The "Arrow+Cloud" icon starts the image upload to the image processing service.
 ![screen3](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen3.png)
 
-In a second step you can create the pixnode in your wiki.
+In a second step you can create the pixnode in your wiki. Press the "Cloud (+)" button to start this procedure.
 ![screen4](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen4.png)
 
+A special pixnode can be created by pressing the folder button. In this case, you define a context page. All projects, which define individual contexts can have such a page. This type of pages lists all linked pixnodes automatically.
 ![screen6](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen6.png)
 
-![screen7](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen7.png)
 
 
 
