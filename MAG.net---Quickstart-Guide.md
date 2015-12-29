@@ -16,11 +16,11 @@ Now it is time to take visual note. Take a photo and you are ready to go. If GPS
 checkbox is checked your note has also a geo-context, beside the project, user and temporal context.
  ![screen5](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen5.png)
 
-
+The "Arrow+Cloud" icon starts the image upload to the image processing service.
 ![screen3](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen3.png)
 
+In a second step you can create the pixnode in your wiki.
 ![screen4](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen4.png)
-
 
 ![screen6](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen6.png)
 
