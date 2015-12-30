@@ -2,7 +2,7 @@
 
 ### Introduction
 The **Pixnode** app is not another file management tool - OK, to be honest, internally we deal with files too!
-But as a user, you do not have to deal with files. Start now and learn the new concept! It is is great and simple. Pixnodes are like digital idea****s.
+But as a user, you do not have to deal with files. Start now and learn the new concept! It is is great and simple. Pixnodes are like digital ideas.
 
 An idea has to be caught. It has to be expressed somehow in a way which allows others to access it. The saying "an images says more than thousands words" was the inspiration for Pixnodes. A convenient way to initiate a visual communication process is possible - (a) if an image exist, and (b) if access to details is simple, even years later. 
 
@@ -13,8 +13,10 @@ A Pixnode is simply a digital representation of an idea. It can be stored in (on
 Linked Data family. The Pixnode offers simple node-functions: (a) export as RDF graph, and (b) import and attach new metadata. A set of neighborhood functions allow shared and collaborative thinking. 
 
 ####How To manage the Lifecycle of a Pixnode
-Simple automatic contextualization only requires a photo. Take it! Ship it! Link it! (TSL)
-[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png|width=48px]]
+Simple automatic contextualization only requires a photo. The following button sequence is used for taking a contextualized note:
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png|width=48px]]
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png|width=48px]][[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/add189.png|width=48px]]
+**Take it! Ship it! Link it! (TSL)**
 
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
 
