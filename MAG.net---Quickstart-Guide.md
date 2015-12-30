@@ -9,9 +9,21 @@ An idea has to be caught. It has to be expressed somehow in a way which allows o
 The MAG.net app takes all kinds of notes as photos on your mobil phone or tablet. It stores the photo and contextual data in a graph database and creates and index from this data. 
 
 ### Pixnodes
-A Pixnode is simply a digital representation of an idea. It can be stored in files inside a folder, which is accessable via webserver.
+A Pixnode is simply a digital representation of an idea. It can be stored in (one or many) files inside a folder, which is accessible via HTTP over the web. The Pixnode has an unique identifier and this makes it a member of the
+Linked Data family. The Pixnode offers simple node-functions: (a) export as RDF graph, and (b) import and attach new metadata. A set of neighborhood functions allow shared and collaborative thinking. 
 
- 
+####How To manage the Lifecycle of a Pixnode
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png)
+
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
+
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250.png)
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250a.png)
+
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png)
+
+
+  
 ## (2) Mobile Data Acquisition
 
 Currently, there is just one mobile app for Android (version 4.4 and higher). The web based user interface is as simple as the Media Wiki software - since a Media-Wiki is the backend of the MAG.net toolbox.
@@ -49,4 +61,3 @@ The storage component has two layers. First, we store the Pixnode on a pixnode-s
 The second layer is the Media-Wiki with Semantic Wiki extensions. Here we place the interlinked Pixnodes. 
 
 The storage components are always under your control! All you need is a pixnode-server. Currently we run one, but because of crazy people, we closed the doors for the public audience. Sorry, but there is a better way of doing that. We offer a step by step guide to setup the Pixnode server, a parcel to deploy it on your Hadoop cluster and a Docker imager to run the self-contained Pixnode server in an autarchic way.
-
