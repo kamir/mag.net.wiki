@@ -45,28 +45,33 @@ available this bar is red and the app can not be used. Make sure, that your devi
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1.png|width=240px]]
 
 The initial context is selected via "Semantic-Context Settings". Here we can switch users and servers. I use the public and the private Wikis from one single device.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1-1.png|width=240px]]
 
 Currently it is possible to select a user name, a project, which defines the context of your pixnode, and activity type and the server to store the data.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen2.png|width=240px]]
 
 Now it is time to take visual note. Take a photo and you are ready to go. If GPS is available and the POI 
 checkbox is checked your note has also a geo-context, beside the project, user and temporal context.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen5.png|width=240px]]
 
 The "Arrow+Cloud" icon starts the image upload to the image processing service.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen3.png|width=240px]]
 
 In a second step you can create the pixnode in your wiki. Press the "Cloud (+)" button to start this procedure.
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen4.png|width=240px]]
 
 A special pixnode can be created by pressing the folder button. In this case, you define a context page. All projects, which define individual contexts can have such a page. This type of pages lists all linked pixnodes automatically.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen6.png|width=240px]]
 
 
 
 
-## (2) Private Storage for Linked Facts
+## 3 : Private Storage for your Linked Facts
 The storage component has two layers. First, we store the Pixnode on a pixnode-server, which is simply a place, where the image file and the annotations file can be stored.
 
 The second layer is the Media-Wiki with Semantic Wiki extensions. Here we place the interlinked Pixnodes. 
