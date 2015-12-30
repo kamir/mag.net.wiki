@@ -1,9 +1,24 @@
-## (1) Mobile Data Acquisition
+## 1 : Core Concepts
+
+### Introduction
+The **Pixnode** app is not another file management tool - OK, to be honest, internally we deal with files too!
+But as a user, you do not have to deal with files. Start now and learn the new concept! It is is great and simple. Pixnodes are like digital idea****s.
+
+An idea has to be caught. It has to be expressed somehow in a way which allows others to access it. The saying "an images says more than thousands words" was the inspiration for Pixnodes. A convenient way to initiate a visual communication process is possible - (a) if an image exist, and (b) if access to details is simple, even years later. 
+
+The MAG.net app takes all kinds of notes as photos on your mobil phone or tablet. It stores the photo and contextual data in a graph database and creates and index from this data. 
+
+### Pixnodes
+A Pixnode is simply a digital representation of an idea. It can be stored in files inside a folder, which is accessable via webserver.
+
+ 
+## (2) Mobile Data Acquisition
 
 Currently, there is just one mobile app for Android (version 4.4 and higher). The web based user interface is as simple as the Media Wiki software - since a Media-Wiki is the backend of the MAG.net toolbox.
 
 After loading the app, it is ready to take notes, if the green bar is visible in the bottom. If the server is not
 available this bar is red and the app can not be used. Make sure, that your device is connected to the network.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1.png|width=240px]]
 
 The initial context is selected via "Semantic-Context Settings". Here we can switch users and servers. I use the public and the private Wikis from one single device.
