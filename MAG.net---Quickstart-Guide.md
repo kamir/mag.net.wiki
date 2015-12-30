@@ -62,6 +62,7 @@ The "Arrow+Cloud" icon starts the image upload to the image processing service.
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen3.png|width=240px]]
 
 In a second step you can create the pixnode in your wiki. Press the "Cloud (+)" button to start this procedure.
+
 [[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen4.png|width=240px]]
 
 A special pixnode can be created by pressing the folder button. In this case, you define a context page. All projects, which define individual contexts can have such a page. This type of pages lists all linked pixnodes automatically.
