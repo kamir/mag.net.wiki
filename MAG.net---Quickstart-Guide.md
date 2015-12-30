@@ -4,6 +4,7 @@ Currently, there is just one mobile app for Android (version 4.4 and higher). Th
 
 After loading the app, it is ready to take notes, if the green bar is visible in the bottom. If the server is not
 available this bar is red and the app can not be used. Make sure, that your device is connected to the network.
+[[https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1.png|width=700px]]
 ![screen1](https://raw.githubusercontent.com/kamir/mag.net/master/app/src/main/docu/v1/screen1.png)
 
 The initial context is selected via "Semantic-Context Settings". Here we can switch users and servers. I use the public and the private Wikis from one single device.
