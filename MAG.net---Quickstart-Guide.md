@@ -26,9 +26,12 @@ You can control your ideas! Define a new Pixnode, which acts like a container or
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250.png|width=48px]]
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250a.png|width=48px]]
 
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
+**Define Hubs, and provide visual hooks! **
 
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/documents16.png)
+Even if a project context does not jet exist - maybe it is not worth to define one jet - you can link any Pixnode
+to any project. Currently we create only one link inside the app, but the Wiki user interface allows modifications. We work already on a new version with some more contextualization features.
+  
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/documents16.png|width=48px]]
 
 
   
