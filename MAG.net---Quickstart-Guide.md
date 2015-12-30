@@ -14,8 +14,10 @@ Linked Data family. The Pixnode offers simple node-functions: (a) export as RDF 
 
 ####How To manage the Lifecycle of a Pixnode
 Simple automatic contextualization only requires a photo. The following button sequence is used for taking a contextualized note:
+
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png|width=48px]]
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png|width=48px]][[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/add189.png|width=48px]]
+
 **Take it! Ship it! Link it! (TSL)**
 
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
