@@ -35,7 +35,7 @@ to any project. Currently we create only one link inside the app, but the Wiki u
 
 _Tag it!_
   
-## (2) Mobile Data Acquisition
+## 2 : Mobile Data Acquisition
 
 Currently, there is just one mobile app for Android (version 4.4 and higher). The web based user interface is as simple as the Media Wiki software - since a Media-Wiki is the backend of the MAG.net toolbox.
 
