@@ -33,7 +33,7 @@ to any project. Currently we create only one link inside the app, but the Wiki u
   
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/documents16.png|width=48px]]
 
-
+_Tag it!_
   
 ## (2) Mobile Data Acquisition
 
