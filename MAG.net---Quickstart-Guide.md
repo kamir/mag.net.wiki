@@ -13,6 +13,7 @@ A Pixnode is simply a digital representation of an idea. It can be stored in (on
 Linked Data family. The Pixnode offers simple node-functions: (a) export as RDF graph, and (b) import and attach new metadata. A set of neighborhood functions allow shared and collaborative thinking. 
 
 ####How To manage the Lifecycle of a Pixnode
+
 Simple automatic contextualization only requires a photo. The following button sequence is used for taking a contextualized note:
 
 [[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png|width=48px]]
@@ -20,10 +21,12 @@ Simple automatic contextualization only requires a photo. The following button s
 
 **Take it! Ship it! Link it! (TSL)**
 
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
+You can control your ideas! Define a new Pixnode, which acts like a container or a folder (for those who like to think in traditional patterns).
 
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250.png)
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250a.png)
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250.png|width=48px]]
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250a.png|width=48px]]
+
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
 
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/documents16.png)
 
