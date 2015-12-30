@@ -13,14 +13,15 @@ A Pixnode is simply a digital representation of an idea. It can be stored in (on
 Linked Data family. The Pixnode offers simple node-functions: (a) export as RDF graph, and (b) import and attach new metadata. A set of neighborhood functions allow shared and collaborative thinking. 
 
 ####How To manage the Lifecycle of a Pixnode
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png)
+Simple automatic contextualization only requires a photo. Take it! Ship it! Link it! (TSL)
+[[https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png|width=48px]]
 
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/photo216.png)
 
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250.png)
 ![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/folder250a.png)
 
-![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/upload127.png)
+![](https://github.com/kamir/mag.net/blob/master/app/src/main/res/drawable/documents16.png)
 
 
   
